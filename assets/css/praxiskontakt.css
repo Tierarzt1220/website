@@ -1,0 +1,34 @@
+.praxis-kontakt {
+  /* Minimal Mistakes sets notice font sizes with !important. */
+  font-size: 1rem !important;
+}
+
+.praxis-kontakt a,
+.praxis-kontakt a:visited,
+.praxis-kontakt a:hover {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #17436a;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.layout--home .page__hero--overlay .btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 0.4rem;
+  background-color: #17364a;
+  color: #fff;
+}
+
+.layout--home .page__hero--overlay .btn:hover {
+  background-color: #0b2536;
+}
+
+.praxis-kontakt a:focus-visible,
+.layout--home .page__hero--overlay .btn:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}

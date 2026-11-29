@@ -15,7 +15,10 @@ header:
   teaser: "/assets/images/termin.jpg"
 ---
 
-**Willkommen bei unserem Buchungssystem!**
+**Telefonische Terminvereinbarung**<br>
+[+43 1 28 32 779](tel:+4312832779)<br>
+Mo–Fr 9:30–19:00 Uhr · Sa 9:30–13:30 Uhr
+{: .notice .praxis-kontakt}
 
 <div class="gcal-2click"
      data-gcal-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2t375kzHzVSuROY7an2pDtjuOuEIU_1pjczjm5DAdvflV_9SF3YjkivJ_n1gbTgO-huoMgtEyr?gv=true"
@@ -84,6 +87,3 @@ header:
   });
 })();
 </script>
-
-### Buchen Sie Ihren Tierarzttermin gleich online...
-...oder rufen Sie unter <a href="tel:+4312832779">+43 1 28 32 779</a> in unserer Ordination an. Wir beraten Sie gerne.

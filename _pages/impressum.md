@@ -24,9 +24,9 @@ UID Nummer: ATU77816026<br />
 Tel.:<a href="tel:+4312832779">+43 1 28 32 779</a><br />
 E-Mail: [praxis@tierarzt.cc](mailto:praxis@tierarzt.cc)
 
-**Hinweis: neue Inhaberin seit 1.3.2022**
+**Übernahme der Ordination**
 
-Die Tierarztpraxis am Mühlgrund (vormals Tierambulatorium am Bacherplatz) ist seit 1.3.2022 im Besitz von Mag. Corinna Rotsejdl. Vor dem 1.3.2022 war das Tierambulatorium am Bacherplatz im Besitz von Mag. Judith Katzensteiner. Sämtliche Kontaktdaten bleiben unverändert.
+Mit 1. Jänner 2026 hat Mag. Corinna Rotsejdl die Tierarztpraxis am Mühlgrund von Dipl.-Tierärztin Eva Panner-Frisch übernommen.
 
 **Haftungsausschluss**
 
