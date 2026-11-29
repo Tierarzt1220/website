@@ -45,7 +45,7 @@ header:
   <noscript>
     <p>
       JavaScript ist deaktiviert. Bitte rufen Sie uns für eine Terminvereinbarung an:
-      <a href="tel:+43 1 28 32 779">+43 1 28 32 779</a>.
+      <a href="tel:+4312832779">+43 1 28 32 779</a>.
     </p>
   </noscript>
 </div>
@@ -86,4 +86,4 @@ header:
 </script>
 
 ### Buchen Sie Ihren Tierarzttermin gleich online...
-...oder rufen Sie unter <a href="tel:+43 1 28 32 779">+43 1 28 32 779</a> in unserer Ordination an. Wir beraten Sie gerne.
+...oder rufen Sie unter <a href="tel:+4312832779">+43 1 28 32 779</a> in unserer Ordination an. Wir beraten Sie gerne.

@@ -38,7 +38,7 @@ Our ordination in 1220 Vienna is equipped with the most modern equipment at the 
 
 We offer consultations in German, English, Spanish and [Hungarian](/magyar/). Please let us know your preferred language when booking.
 
-In order to avoid waiting times, we kindly ask you to register with us before your visit. Either in our [online calendar (only available in German, but easy to use)](/buchungstool/) or by phone at  <a href="tel: + 43 1 28 32 779">+43 1 28 32 779</a>.
+In order to avoid waiting times, we kindly ask you to register with us before your visit. Either in our [online calendar (only available in German, but easy to use)](/buchungstool/) or by phone at  <a href="tel:+4312832779">+43 1 28 32 779</a>.
 We'd love to help you.
 
 We are looking forward to your visit!
@@ -50,7 +50,7 @@ We are looking forward to your visit!
 Tierarztpraxis am Mühlgrund - Mag. Corinna Rotsejdl    
 Langobardenstraße 44, 1220 Wien  
 <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@tierarzt.cc">praxis@tierarzt.cc</a>  
-<i class="fas fa-fw fa-phone"></i> <a href="tel: + 43 1 28 32 779">+43 1 28 32 779</a>
+<i class="fas fa-fw fa-phone"></i> <a href="tel:+4312832779">+43 1 28 32 779</a>
 {: .notice}
 
 

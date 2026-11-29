@@ -17,7 +17,7 @@ excerpt: "Um zu helfen, kommen wir gerne zu Ihnen."
 Tierarztpraxis am Mühlgrund 
 Langobardenstraße 44, 1220 Wien  
 <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@tierarzt.cc">praxis@tierarzt.cc</a>  
-<i class="fas fa-fw fa-phone"></i> <a href="tel: + 43 1 28 32 779">+43 1 28 32 779</a>
+<i class="fas fa-fw fa-phone"></i> <a href="tel:+4312832779">+43 1 28 32 779</a>
 {: .notice}
 
 
@@ -42,7 +42,7 @@ Wenn Sie einen Hausbesuch wünschen, melden Sie sich bitte telefonisch oder via 
 Tierarztpraxis am Mühlgrund 
 Langobardenstraße 44, 1220 Wien  
 <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@tierarzt.cc">praxis@tierarzt.cc</a>  
-<i class="fas fa-fw fa-phone"></i> <a href="tel: + 43 1 28 32 779">+43 1 28 32 779</a>
+<i class="fas fa-fw fa-phone"></i> <a href="tel:+4312832779">+43 1 28 32 779</a>
 {: .notice}
 
 **Region**

@@ -23,7 +23,7 @@ Mit unserem Online Buchungstool können Sie zu jeder Tageszeit einen Termin bei 
 Mag. Corinna Rotsejdl  
 Langobardenstraße 44, 1220 Wien  
 <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@tierarzt.cc">praxis@tierarzt.cc</a>  
-<i class="fas fa-fw fa-phone"></i> <a href="tel: + 43 1 28 32 779">+43 1 28 32 779</a>
+<i class="fas fa-fw fa-phone"></i> <a href="tel:+4312832779">+43 1 28 32 779</a>
 {: .notice}
 
 

@@ -100,7 +100,7 @@ Liebe Grüße
       <span>Tierpflege &amp; Praxisorganisation</span>
     </div>
     <p>Wir möchten Menschen kennenlernen, die aufmerksam mit Tieren umgehen, offen auf Tierhalterinnen und Tierhalter zugehen und gerne im Team arbeiten. Ob sich eine passende Möglichkeit ergibt, besprechen wir individuell mit dir.</p>
-    <a class="career-button career-button--primary" href="mailto:{{ career.email | escape }}?subject={{ initiative_subject | strip | url_encode }}&amp;body={{ initiative_body | strip | url_encode }}">Initiativbewerbung per E-Mail</a>
+    <a class="career-button career-button--primary" href="mailto:{{ career.email | escape }}?subject={{ initiative_subject | strip | url_encode | replace: '+', '%20' }}&amp;body={{ initiative_body | strip | url_encode | replace: '+', '%20' | replace: '%0A', '%0D%0A' }}">Initiativbewerbung per E-Mail</a>
   </section>
 
   <section class="career-section" id="praktikum" aria-labelledby="career-internship-title">
@@ -117,14 +117,14 @@ Liebe Grüße
         <h3>Praktika für Studierende &amp; in Ausbildung</h3>
         <p>Du studierst Veterinärmedizin oder möchtest im Rahmen deiner Ausbildung praktische Erfahrungen sammeln? Für ein Pflichtpraktikum oder Ferialpraktikum klären wir gemeinsam, ob Zeitraum, Lernziele und Betreuung zusammenpassen.</p>
         <p>Schick uns deine Ausbildung, den gewünschten Zeitraum, die Dauer und etwaige Vorgaben deiner Ausbildungsstätte.</p>
-        <a class="career-button" href="mailto:{{ career.email | escape }}?subject={{ internship_subject | strip | url_encode }}&amp;body={{ internship_body | strip | url_encode }}">Praktikum anfragen</a>
+        <a class="career-button" href="mailto:{{ career.email | escape }}?subject={{ internship_subject | strip | url_encode | replace: '+', '%20' }}&amp;body={{ internship_body | strip | url_encode | replace: '+', '%20' | replace: '%0A', '%0D%0A' }}">Praktikum anfragen</a>
       </article>
       <article class="career-card">
         <span class="career-card-number" aria-hidden="true">02</span>
         <h3>Berufspraktische Tage &amp; Schnuppertage</h3>
         <p>Auch Schülerinnen und Schüler sind herzlich willkommen. Du möchtest wissen, ob ein Beruf mit Tieren zu dir passt? Bei berufspraktischen Tagen kannst du unser Team begleiten und erste Einblicke in die Arbeit beim Tierarzt gewinnen.</p>
         <p>Nenne uns bitte deine Schule, Schulstufe, den vorgesehenen Zeitraum und die schulischen Vorgaben. Berufserfahrung brauchst du dafür nicht – Neugier und Interesse sind ein guter Anfang.</p>
-        <a class="career-button" href="mailto:{{ career.email | escape }}?subject={{ school_subject | strip | url_encode }}&amp;body={{ school_body | strip | url_encode }}">Berufspraktische Tage anfragen</a>
+        <a class="career-button" href="mailto:{{ career.email | escape }}?subject={{ school_subject | strip | url_encode | replace: '+', '%20' }}&amp;body={{ school_body | strip | url_encode | replace: '+', '%20' | replace: '%0A', '%0D%0A' }}">Berufspraktische Tage anfragen</a>
       </article>
     </div>
   </section>

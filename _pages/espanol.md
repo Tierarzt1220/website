@@ -37,7 +37,7 @@ Nuestro consultorio veterinario, ubicado en el distrito 22 de Viena, está equip
 
 Ofrecemos consultas en alemán, inglés, español y [húngaro](/magyar/). Indíquenos su idioma preferido al reservar la cita.
 
-Para disminuir el tiempo de espera, le pedimos que haga una cita previa, puede ser en nuestro [calendario de citas en línea (esta solo disponible en alemán, pero es muy fácil de usar)](/buchungstool/) o estaremos atentos de atenderlos en nuestro teléfono +43 1 28 32 779.
+Para disminuir el tiempo de espera, le pedimos que haga una cita previa, puede ser en nuestro [calendario de citas en línea (esta solo disponible en alemán, pero es muy fácil de usar)](/buchungstool/) o estaremos atentos de atenderlos en nuestro teléfono [+43 1 28 32 779](tel:+4312832779).
 
 Esperamos su visita.
 
@@ -47,7 +47,7 @@ Esperamos su visita.
 Tierarztpraxis am Mühlgrund - Mag. Corinna Rotsejdl  
 Langobardenstraße 44, 1220 Wien  
 <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@tierarzt.cc">praxis@tierarzt.cc</a>  
-<i class="fas fa-fw fa-phone"></i> <a href="tel: + 43 1 28 32 779">+43 1 28 32 779</a>
+<i class="fas fa-fw fa-phone"></i> <a href="tel:+4312832779">+43 1 28 32 779</a>
 {: .notice}
 
 **Nuestro horario de apertura:**
