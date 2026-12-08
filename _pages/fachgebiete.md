@@ -23,7 +23,7 @@ Wir bieten Ihnen das komplette Leistungsspektrum der modernen Veterinärmedizin 
 - EKG
 - [Digitales Röntgen](/digitales-roentgen/)
 - Gynäkologie
-- Urologie
+- Urologie – [Harnwegsprobleme](/harnwegsprobleme/)
 - [Dermatologie](/dermatologie/)
 - Diagnostik
 - [Kardiologie](/kardiologie/)
@@ -34,8 +34,8 @@ Wir bieten Ihnen das komplette Leistungsspektrum der modernen Veterinärmedizin 
 - Geburtshilfe
 - [Impfberatung und Impfungen](/vorsorge-impfungen/)
 - [Zahnbehandlung und Zahnsanierung](/zahnmedizin/)
-- Ophthalmologie
-- Schmerztherapie
+- Ophthalmologie – [Augenuntersuchung](/augenuntersuchung/)
+- Schmerztherapie – [Arthrose bei Hund und Katze](/arthrose-schmerztherapie/)
 - Verhaltenstherapie
 - [Kleine Heimtiere](/kleine-heimtiere/)
 - Vögel

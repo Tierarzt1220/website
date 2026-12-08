@@ -1,61 +1,117 @@
 ---
-title: "Zahnmedizin für Hunde & Katzen in 1220 Wien"
-description: "Zahnkontrolle und Zahnbehandlung für Hunde und Katzen in 1220 Wien: Beschwerden erkennen, Behandlung verstehen und Zahngesundheit zu Hause unterstützen."
-layout: single
+title: "Zahnbehandlungen und Dentalröntgen in 1220 Wien"
+description: "Zahnbehandlungen und Dentalröntgen für Hunde und Katzen in 1220 Wien. Unser Team bespricht mit Ihnen Befund, Behandlung und Nachsorge."
+excerpt: "Zahnbehandlungen und Dentalröntgen für Hunde und Katzen in 1220 Wien. Unser Team bespricht mit Ihnen Befund, Behandlung und Nachsorge."
+layout: "single"
 classes: ""
-toc: false
-author_profile: false
 share: false
+service_review: false
+image: "/assets/images/zahnmedizin.webp"
 search: true
 sitemap: true
-service_review: false
-permalink: /zahnmedizin/
-canonical_url: https://tierarzt.cc/zahnmedizin/
-image: /assets/images/service-review/zahnmedizin.jpg
+permalink: "/zahnmedizin/"
+canonical_url: "https://tierarzt.cc/zahnmedizin/"
+toc: true
+toc_label: "Auf dieser Seite"
+author_profile: false
+header: {"image": "/assets/images/zahnmedizin.webp", "image_description": "Mag. med. vet. Jennifer Malandi erklärt eine Zahndarstellung am Bildschirm.", "teaser": "/assets/images/zahnmedizin.webp"}
 ---
 
-[Zurück zu den Leistungen](/leistungen/)
+Zahnprobleme können schmerzen, obwohl ein Tier weiter frisst. In der Tierarztpraxis am Mühlgrund, Langobardenstraße 44, 1220 Wien, stehen eine Dentaleinheit und Dentalröntgen für die zahnmedizinische Versorgung von Hunden und Katzen zur Verfügung. Damit können wir auch Zahnwurzeln und den umgebenden Knochen in die Beurteilung und Behandlungsplanung einbeziehen.
 
-Gesunde Zähne bedeuten mehr als einen frischen Atem. Schmerzen im Maul können Fressen, Spielen und Wohlbefinden beeinträchtigen. Viele Tiere zeigen ihre Beschwerden jedoch kaum. In unserer Praxis nehmen wir Zahn- und Maulgesundheit deshalb ernst — auch wenn Ihr Tier noch normal frisst.
+> **Wichtig:** Bei einer Verletzung des Kiefers, starker oder anhaltender Blutung, Atemproblemen oder wenn Ihr Tier nicht mehr fressen kann, bitte sofort telefonisch tierärztliche Hilfe organisieren. Warten Sie dann nicht auf einen regulären Zahntermin.
 
-<figure>
-  <img src="/assets/images/service-review/zahnmedizin.jpg" alt="Comicillustration einer Zahnkontrolle bei einem Hund" width="1200" height="800" decoding="async" style="width:100%;height:auto;">
-</figure>
+## Mag. med. vet. Jennifer Malandi – Ihre Ansprechpartnerin für komplizierte Zahnfälle
 
-## Welche Veränderungen sollten Sie abklären lassen?
+Unser tierärztliches Team untersucht und behandelt die Zähne Ihres Tieres. Bei komplizierten Befunden unterstützt uns [Mag. med. vet. Jennifer Malandi](/team/jennifermalandi/) bei der Abklärung und Behandlungsplanung. Sie ist Fachtierärztin für Kleintiere mit den Schwerpunkten Zahnmedizin und Kieferchirurgie.
 
-Anhaltender Mundgeruch, gerötetes Zahnfleisch, vermehrtes Speicheln oder verändertes Kauverhalten können Hinweise auf Zahnprobleme sein. Manche Tiere lassen Futter fallen, bevorzugen weiche Nahrung oder ziehen sich zurück. Solche Beobachtungen sind wertvoll, ersetzen aber keine Untersuchung.
+<span id="welche-veränderungen-sollten-sie-abklären-lassen"></span>
 
-## Die erste Zahnkontrolle
+## Wann sollten Zähne und Maul untersucht werden?
+
+Anhaltender Mundgeruch, gerötetes oder blutendes Zahnfleisch, vermehrtes Speicheln, Futterfallenlassen oder einseitiges Kauen sind Gründe für eine Untersuchung. Auch Rückzug oder Abwehr beim Berühren des Mauls können auf Schmerzen hinweisen. Gerade Katzen fressen trotz schmerzhafter Zähne oft weiter.
+
+<span id="die-erste-zahnkontrolle"></span>
 
 Am wachen Tier können wir uns einen ersten Eindruck von Zähnen und Maulhöhle verschaffen. Diese Untersuchung hat Grenzen: Nicht alle Bereiche sind zugänglich, und Veränderungen unter dem Zahnfleisch bleiben verborgen.
 
-Eine vollständige zahnmedizinische Untersuchung und gründliche Behandlung erfolgen bei Hund und Katze in der Regel unter Allgemeinanästhesie. Wir besprechen, welche Voruntersuchungen dafür sinnvoll sind und wie Narkose und Schmerztherapie geplant werden.
+## Was zeigt das Dentalröntgen?
 
-## Was gehört zu einer Zahnbehandlung?
+Mit kleinen, im Maul positionierten Sensoren entstehen gezielte Aufnahmen der Zähne, Wurzeln und angrenzenden Knochenbereiche. So lassen sich Veränderungen beurteilen, die von außen nicht sichtbar sind. Dentalröntgen ist deshalb auch bei äußerlich unauffälligen Zähnen sinnvoll und nicht nur bei besonders kompliziert wirkenden Fällen. Die Aufnahmen ergänzen die Untersuchung und helfen bei der Planung sowie Kontrolle von Eingriffen.
 
-Je nach Befund können die Entfernung von Belägen oberhalb und unterhalb des Zahnfleischrandes, die Beurteilung des Zahnhalteapparats und weitere Maßnahmen erforderlich sein. Nicht erhaltungsfähige Zähne müssen gegebenenfalls entfernt werden. Ziel ist ein möglichst schmerzfreies, funktionelles Gebiss — nicht nur eine saubere Oberfläche.
+<span id="was-gehört-zu-einer-zahnbehandlung"></span>
 
-## Zahnsanierung
+<span id="zahnsanierung"></span>
 
-Bei einer Zahnsanierung entfernen wir Zahnstein und reinigen die Zähne gründlich. Anschließend werden die Zahnoberflächen poliert. Welche weiteren Behandlungsschritte nötig sind, hängt vom Zustand der Zähne und des Zahnfleisches ab. Wir besprechen den voraussichtlichen Umfang vorab mit Ihnen und planen eine passende Schmerztherapie. So begleiten wir Ihr Tier auf dem Weg zu mehr Wohlbefinden beim Fressen und im Alltag.
+## Zahnreinigung und Behandlung nach Befund
 
-## Nach der Behandlung
+Bei der Untersuchung beurteilen wir jeden Zahn und den Zahnhalteapparat. Zur professionellen Reinigung gehören die Entfernung von Belägen oberhalb und unterhalb des Zahnfleischrandes und die anschließende Politur. Entzündungen des Zahnhalteapparats, beschädigte Zähne oder schmerzhafte Veränderungen erfordern einen individuellen Behandlungsplan. Nicht erhaltungsfähige Zähne müssen gegebenenfalls entfernt werden; Dentalaufnahmen unterstützen dabei die Planung und Kontrolle.
 
-Sie erhalten Hinweise zur Fütterung, verordneten Medikamenten und erforderlichen Kontrollen. Nach Zahnentfernungen können vorübergehend angepasste Fütterung und Schonung nötig sein. Der konkrete Plan richtet sich nach dem Eingriff.
+## Zahnresorptionen bei Katzen
 
-## Was können Sie zu Hause tun?
+Bei Zahnresorptionen wird Zahnsubstanz abgebaut; häufig wird dafür noch die Bezeichnung FORL verwendet. Solche Veränderungen können schmerzhaft sein und unter dem Zahnfleisch verborgen bleiben. Röntgenbilder helfen, Art und Ausmaß zu beurteilen und die passende Behandlung festzulegen. Nicht jede Veränderung lässt sich am wachen Tier erkennen.
 
-Regelmäßiges, behutsam aufgebautes Zähneputzen kann Zahnbelag reduzieren. Verwenden Sie geeignete Tierzahnpasta und beginnen Sie nicht an einer schmerzhaften Maulhöhle. Auch bei guter Pflege bleiben Kontrollen wichtig.
+## Narkose und Schmerztherapie
 
-Wir helfen Ihnen, eine alltagstaugliche Zahnpflege zu finden, die zu Ihrem Tier passt. Wenn Ihr Tier Berührungen am Maul plötzlich abwehrt, lassen Sie es bitte untersuchen, statt das Putzen zu erzwingen.
+Für eine vollständige Untersuchung, intraorale Röntgenaufnahmen und eine gründliche Zahnbehandlung brauchen Hunde und Katzen eine Allgemeinanästhesie. Ein Tubus schützt die Atemwege vor Spülflüssigkeit und Partikeln; Überwachung und individuell geplante Schmerztherapie gehören dazu. Wir prüfen den Gesundheitszustand und besprechen Vorbereitung, Nutzen und Risiken vorab. Das Alter allein entscheidet nicht, ob eine Narkose sinnvoll ist.
 
-## Weitere passende Informationen
+## So planen wir den Termin
 
-Lesen Sie auch, wie wir Ihr Tier bei [Chirurgie und Narkose](/chirurgie/) begleiten und welche Rolle regelmäßige [Vorsorgeuntersuchungen](/vorsorge-impfungen/) spielen.
+Am Anfang stehen die Voruntersuchung und ein Gespräch über Beschwerden, Vorerkrankungen und Medikamente. Wir erläutern den erwartbaren Umfang und die voraussichtlichen Kosten. Zusätzliche Befunde können erst unter Narkose oder im Dentalröntgen erkennbar werden. Deshalb vereinbaren wir vorher, wie in diesem Fall entschieden wird und unter welcher Nummer Sie erreichbar sind. Komplexere Fälle beurteilen wir einzeln; falls eine weitergehende Versorgung nötig ist, besprechen wir die passende Überweisung.
 
-## Termin in unserer Praxis
+<span id="nach-der-behandlung"></span>
 
-Gerne besprechen wir Ihre Fragen in der Tierarztpraxis am Mühlgrund, Langobardenstraße 44, 1220 Wien. [Kontaktieren Sie uns](/kontakt/) oder nutzen Sie die [Terminbuchung](/buchungstool/). Bei akuten Beschwerden melden Sie sich bitte telefonisch.
+<span id="was-können-sie-zu-hause-tun"></span>
 
-[Zurück zu den Leistungen](/leistungen/)
+## Nachsorge und Zahnpflege zu Hause
+
+Bei der Abholung erhalten Sie konkrete Hinweise zu Fütterung, Schmerzmitteln, Schonung und Kontrollen. Nach Zahnentfernungen beginnen Sie an den behandelten Stellen erst nach Freigabe wieder mit dem Putzen. Behutsam aufgebautes Zähneputzen mit geeigneter Tierzahnpasta kann langfristig Zahnbelag reduzieren. Es ersetzt keine Behandlung schmerzhafter Zähne und keine regelmäßigen Kontrollen.
+
+## Häufige Fragen
+
+### Reicht es, sichtbaren Zahnstein zu entfernen?
+
+Eine saubere Zahnoberfläche allein erlaubt keine vollständige Beurteilung. Erkrankungen können unter dem Zahnfleisch und an den Wurzeln liegen. Untersuchung, Sondierung und Dentalröntgen helfen, diese Bereiche mitzubeurteilen.
+
+### Kann das Dentalröntgen ohne Narkose erfolgen?
+
+Intraorale Sensoren müssen exakt und ruhig positioniert werden. Bei Hund und Katze erfolgen diese Aufnahmen deshalb zusammen mit der zahnmedizinischen Untersuchung unter Narkose.
+
+### Sind komplizierte Zahnbehandlungen immer bei Ihnen möglich?
+
+Der Umfang richtet sich nach dem konkreten Befund und den Bedürfnissen des Tieres. Wir klären vorab, welche Versorgung in 1220 durchgeführt werden kann und ob für einzelne Fragestellungen eine weitergehende Überweisung sinnvoll ist.
+
+<span id="weitere-passende-informationen"></span>
+
+## Weiterführende Informationen
+
+- [Narkose bei Hund und Katze: gut vorbereitet](/narkose-vorbereitung/)
+- [Nach der Operation: Pflege und Nachkontrolle](/operationsnachsorge/)
+- [Seniorenvorsorge für Hund und Katze](/seniorenvorsorge/)
+- [Chirurgie und Narkose](/chirurgie/)
+- [Vorsorgeuntersuchungen](/vorsorge-impfungen/)
+- [Alle Ratgeber](/ratgeber/)
+- [Alle Leistungen](/leistungen/)
+
+## Quellen und weiterführende Informationen
+
+- [AAHA: Untersuchung unter Narkose und intraorales Dentalröntgen](https://www.aaha.org/resources/2019-aaha-dental-care-guidelines-for-dogs-and-cats/unconscious/)
+- [AAHA: Narkose und Schmerztherapie bei Zahnbehandlungen](https://www.aaha.org/resources/2019-aaha-dental-care-guidelines-for-dogs-and-cats/key-points/)
+- [AAHA: Schritte der professionellen Zahnbehandlung](https://www.aaha.org/resources/2019-aaha-dental-care-guidelines-for-dogs-and-cats/essential-steps/)
+- [Cornell University: Zahnmedizin und orale Chirurgie](https://www.vet.cornell.edu/hospitals/services/dentistry-and-oral-surgery)
+- [Cornell University: Zahnresorptionen bei Katzen](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/tooth-resorption)
+- [AVDC: Stellungnahmen zur tierärztlichen Zahnmedizin](https://avdc.org/about/)
+
+Stand: 06.12.2026.
+
+<span id="termin-in-unserer-praxis"></span>
+
+## Termin und Kontakt
+
+Tierarztpraxis am Mühlgrund, Langobardenstraße 44, 1220 Wien.
+
+Für reguläre Untersuchungen können Sie [online einen Termin vereinbaren](/buchungstool/) oder uns während der Öffnungszeiten unter [+43 1 28 32 779](tel:+4312832779) erreichen. Bei akuten Beschwerden bitte zuerst telefonisch Kontakt aufnehmen.
+
+[Kontakt und Anfahrt](/kontakt/)
+
+*Diese allgemeinen Informationen ersetzen keine Untersuchung und keinen individuellen Behandlungsplan.*

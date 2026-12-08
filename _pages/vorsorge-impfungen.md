@@ -30,7 +30,7 @@ Welche weiteren Untersuchungen sinnvoll sind, hängt von Alter, Tierart, Vorgesc
 
 ## Junge Tiere gut begleiten
 
-Bei jungen Tieren stehen Entwicklung, Ernährung und ein passender Schutz vor Infektionskrankheiten im Vordergrund. Auch Fragen zur Haltung, zum Zusammenleben und zu anstehenden Veränderungen dürfen beim Termin Platz haben.
+Beim [ersten Tierarztbesuch mit Welpen und Kitten](/welpen-kitten/) stehen Entwicklung, Ernährung und ein passender Schutz vor Infektionskrankheiten im Vordergrund. Auch Fragen zur Haltung, zum Zusammenleben und zu anstehenden Veränderungen dürfen beim Termin Platz haben.
 
 Bringen Sie vorhandene Impfunterlagen mit, damit wir bereits erfolgte Impfungen nachvollziehen können.
 
@@ -42,7 +42,7 @@ Nicht jede Impfung muss jedes Jahr aufgefrischt werden. Die Abstände richten si
 
 ## Ältere Tiere aufmerksam begleiten
 
-Mehr Ruhebedürfnis oder nachlassende Beweglichkeit sollten nicht automatisch als „nur das Alter“ abgetan werden. Wir besprechen, welche Kontrollen zu Ihrem Tier passen und ob kürzere Untersuchungsabstände sinnvoll sind.
+Mehr Ruhebedürfnis oder nachlassende Beweglichkeit sollten nicht automatisch als „nur das Alter“ abgetan werden. Wir besprechen, welche [Vorsorgeuntersuchungen im Alter](/seniorenvorsorge/) zu Ihrem Tier passen und ob kürzere Untersuchungsabstände sinnvoll sind.
 
 Hilfreich sind Notizen zu Gewicht, Trinkmenge, Appetit und Verhalten. So lassen sich schleichende Veränderungen besser einordnen.
 

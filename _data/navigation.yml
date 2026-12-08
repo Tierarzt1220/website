@@ -9,6 +9,8 @@ main:
     url: /team/
   - title: "Leistungen"
     url: /leistungen/
+  - title: "Ratgeber"
+    url: /ratgeber/
   - title: "Kontakt"
     url: /kontakt/
   - title: "English"

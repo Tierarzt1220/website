@@ -66,6 +66,6 @@ Ihr Tier bleibt während des Aufwachens nicht allein. Wir kontrollieren regelmä
 
 Erst wenn sich Ihr Tier ausreichend von der Narkose erholt hat und sein Zustand stabil ist, darf es nach Hause. Bei der Abholung erklären wir Ihnen, wie Sie Ihr Tier zu Hause betreuen, welche Medikamente gegeben werden sollen und worauf Sie in den folgenden Tagen achten müssen.
 
-Bei Fragen oder Unsicherheiten sind wir selbstverständlich für Sie da.
+Bei Fragen oder Unsicherheiten sind wir selbstverständlich für Sie da. Weitere Informationen finden Sie zur [Vorbereitung auf die Narkose](/narkose-vorbereitung/) und zur [Pflege nach der Operation](/operationsnachsorge/).
 
 <i class="fa-solid fa-arrow-left-long"></i> [Zurück zu den Leistungen](/leistungen/)

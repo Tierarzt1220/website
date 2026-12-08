@@ -52,7 +52,7 @@ Schallwellen eignen sich besonders zur Untersuchung von Bauchorganen und Weichte
 ## [Herzultraschall](/kardiologie/)
 Die Ultraschall Untersuchung des Herzens (kurz Herzschall) ist eine Spezialform der Ultraschalluntersuchung. Dabei kommt eine eigene Sonde und spezielle Software zum Einsatz. Ziel ist es, das Herz genau zu überprüfen und gegebenenfalls Probleme frühzeitig zu erkennen. Die meisten Herzprobleme können mit Medikamenten gut eingestellt werden.
 
-## Blutdruckmessung
+## [Blutdruckmessung](/blutdruckmessung/)
 
 Da auch bei Hund und Katze ein zu hoher Blutdruck gefährlich werden und leider eine Begleiterscheinung verschiedener Erkrankungen wie Schilddrüsenüberfunktion oder Herz- und Nierenproblemen sein kann, ist eine regelmäßige Messung des Blutdrucks besonders bei älteren Tieren wichtig.
 Die Tiere sollten dabei möglichst entspannt sein und wir empfehlen gerade bei aufgeregten Patienten, dass diese vorher für 10-15min in unserer Praxis in einem separaten Raum mit ihrem Besitzer zur Ruhe kommen. Damit wir möglichst genaue Werte bekommen, messen wir normalerweise mindestens 3x an der Pfote oder am Schwanzanfang, was gerade Katzen sehr gut tolerieren.

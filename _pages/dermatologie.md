@@ -54,6 +54,8 @@ Sie müssen die Ursache nicht selbst herausfinden. Wir gehen die nächsten Schri
 
 ## Weitere passende Informationen
 
+[Ohrenentzündungen](/ohrenentzuendung/) und [Knoten an der Haut](/knoten-haut/) haben eigene Ratgeber.
+
 Je nach Fragestellung können Untersuchungen in unserem [In-House-Labor](/in-house-labor/) oder eine strukturierte [Ernährungsberatung](/ernaehrungsberatung/) ergänzend sinnvoll sein.
 
 ## Termin in unserer Praxis

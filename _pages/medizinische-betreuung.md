@@ -13,7 +13,7 @@ permalink: /medizinische-betreuung/
 
 Damit Krankheiten oder gesundheitliche Probleme möglichst frühzeitig erkannt und behandelt werden können, ist es ratsam, Ihr Tier in regelmässigen Abständen tierärztlich untersuchen zu lassen. 1x pro Jahr (bei älteren Tieren eher 2-3x jährlich) empfiehlt sich zumindest eine klinische Untersuchung (Zähne und Maulhöhle, Abhören von Herz und Lunge, Abtasten des Bauches etc), um eine grobe Einschätzung des Gesundheitszustandes Ihres Lieblings vornehmen zu können. Bei Bedarf kann dann die Untersuchung um Labortests oder bildgebende Diagnostik erweitert werden.
 
-## Altersvorsorge
+## [Altersvorsorge](/seniorenvorsorge/)
 
 Die Jahre gehen leider auch an unseren Tieren nicht spurlos vorüber und mit dem Alter können auch oftmals Beschwerden oder Krankheiten auftreten. Mit einer Blutuntersuchung oder einem Röntgen können Ursachen für Probleme gefunden und schnell eine Therapie oder Unterstützung eingeleitet werden.
 

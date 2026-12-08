@@ -19,7 +19,7 @@ Fachtierärztin für Kleintiere, ÖTK Diplom Ernährungsberatung
 
 Tiere begleiten mich nicht nur beruflich, sondern sind seit jeher ein wichtiger Teil meines Lebens. Mit über 10 Jahren Berufserfahrung in zwei renommierten Tierkliniken sowie als Fachtierärztin für Kleintiere biete ich eine fundierte, moderne und individuelle tiermedizinische Betreuung.
 
-Zu meinen besonderen Schwerpunkten zählen die Zahnmedizin und Kieferchirurgie. Darüber hinaus bin ich diplomierte Ernährungsberaterin und unterstütze Tierhalterinnen und Tierhalter dabei, die Gesundheit ihrer Tiere durch eine optimale Ernährung nachhaltig zu fördern.
+Zu meinen besonderen Schwerpunkten zählen die [Zahnmedizin und Kieferchirurgie](/zahnmedizin/). Darüber hinaus bin ich diplomierte Ernährungsberaterin und unterstütze Tierhalterinnen und Tierhalter dabei, die Gesundheit ihrer Tiere durch eine optimale Ernährung nachhaltig zu fördern.
 
 Eine besondere Herzensangelegenheit sind für mich kleine Heimtiere. Durch eine zweijährige Spezialausbildung in Deutschland habe ich mich intensiv auf die Diagnostik und Behandlung von Kaninchen, Meerschweinchen, Hamstern, Ratten und anderen Heimtieren spezialisiert.
 
