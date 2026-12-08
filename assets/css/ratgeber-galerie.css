@@ -1,0 +1,71 @@
+/* Image links for the Ratgeber overview. */
+.page__content ul.ratgeber-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin: 0.9rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content .ratgeber-grid > li {
+  display: flex;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.page__content a.ratgeber-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #c8dce6;
+  border-radius: 0.65rem;
+  background: #fff;
+  color: #173c55;
+  text-decoration: none;
+}
+
+.page__content .ratgeber-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.page__content .ratgeber-card span {
+  display: block;
+  padding: 0.65rem 0.8rem 0.8rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.page__content .ratgeber-card:hover,
+.page__content .ratgeber-card:focus-visible {
+  border-color: #33799a;
+  color: #124e6e;
+}
+
+.page__content .ratgeber-card:hover span,
+.page__content .ratgeber-card:focus-visible span {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.page__content .ratgeber-card:focus-visible {
+  outline: 3px solid #176689;
+  outline-offset: 3px;
+}
+
+@media (min-width: 64em) {
+  .page__content ul.ratgeber-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
