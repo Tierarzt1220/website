@@ -5,84 +5,86 @@ sitemap: false
 search: false
 permalink: "/vorschau/theobromin-rechner/"
 ---
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Theobromin- und Schokoladenrechner | Vorschau</title><meta name="description" content="Schätzrechner für Theobromin und Koffein mit Tierart, Körpergewicht und Schokoladenmenge."><link rel="canonical" href="https://tierarzt.cc/vorschau/theobromin-rechner/"><link rel="stylesheet" href="/vorschau/assets/css/preview.css"><link rel="stylesheet" href="/vorschau/assets/css/chocolate.css"><script src="/vorschau/assets/js/chocolate-core.js" defer></script><script src="/vorschau/assets/js/chocolate-ui.js" defer></script></head><body><header class="preview-header" id="top"><p class="preview-note">Vorschau – Entwurf zur Durchsicht</p><nav class="preview-nav" aria-label="Vorschau-Navigation"><a href="/vorschau/">Zur Übersicht</a></nav><h1>Theobromin- und Schokoladenrechner</h1></header><main><p class="lead">Wie viel Schokolade ist für ein Tier mit einem bestimmten Gewicht problematisch? Dieser Rechner schätzt die Belastung durch Theobromin und Koffein. Die Risikobereiche gelten ausschließlich für Hunde; bei anderen Tierarten erfolgt keine automatische Einstufung.</p><section class="choc" data-chocolate-calculator aria-label="Schokoladenrechner">
-  <div class="choc-banner">
-    <b>Schokolade gefressen?</b> Rufen Sie bei Beschwerden, unbekannter Menge oder problematischen weiteren Zutaten sofort eine erreichbare Tierarztpraxis oder Tierklinik an. Nicht auf das Ergebnis oder erste Symptome warten.
-  </div>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Theobromin- und Schokoladenrechner | Vorschau</title><meta name="description" content="Geschätzte Theobromindosis anhand von Schokoladensorte, gefressener Menge und Körpergewicht."><link rel="canonical" href="https://tierarzt.cc/vorschau/theobromin-rechner/"><link rel="stylesheet" href="/vorschau/assets/css/preview.css"><link rel="stylesheet" href="/vorschau/assets/css/chocolate.css"><script src="/vorschau/assets/js/chocolate-core.js?v=1634f3d806" defer></script><script src="/vorschau/assets/js/chocolate-ui.js?v=e76c869461" defer></script></head><body><header class="preview-header" id="top"><p class="preview-note">Vorschau – Entwurf zur Durchsicht</p><nav class="preview-nav" aria-label="Vorschau-Navigation"><a href="/vorschau/">Zur Übersicht</a></nav><h1>Theobromin- und Schokoladenrechner</h1></header><main><p class="lead">Wie viel Theobromin hat Ihr Tier aufgenommen? Geben Sie Körpergewicht, Schokoladensorte und gefressene Menge ein. Der Rechner zeigt die geschätzte Dosis in Milligramm Theobromin pro Kilogramm Körpergewicht. Für Hunde ordnet er den Wert zusätzlich ein.</p><section class="choc" data-chocolate-calculator aria-label="Schokoladenrechner">
+  <div class="choc-banner"><strong>Ihr Tier zeigt Beschwerden oder die Menge oder Sorte ist unklar?</strong> Rufen Sie gleich eine erreichbare Tierarztpraxis oder Tierklinik an. Dasselbe gilt, wenn weitere gefährliche Zutaten oder Teile der Verpackung gefressen wurden.</div>
   <div class="choc-grid">
     <form class="choc-form" novalidate>
-      <p class="choc-kicker">1 · Angaben zur Aufnahme</p>
-      <label for="choc-species">Tierart</label><select id="choc-species" name="species"><option value="dog">Hund</option><option value="cat">Katze</option><option value="other">Andere Tierart</option></select>
+      <p class="choc-kicker">Angaben zur Aufnahme</p>
+      <label for="choc-species">Tierart</label>
+      <select id="choc-species" name="species"><option value="dog">Hund</option><option value="cat">Katze</option><option value="other">Andere Tierart</option></select>
       <div class="choc-slider-field" data-slider-field="weight" data-unit="kg">
-        <div class="choc-slider-heading"><label for="choc-weight-range">Körpergewicht</label><output for="choc-weight-range choc-weight" data-slider-value="weight">10 kg</output></div>
-        <input id="choc-weight-range" name="weightRange" data-range-for="weight" type="range" min="0.1" max="100" step="0.1" value="10" aria-describedby="choc-weight-help">
-        <div class="choc-range-labels"><span data-range-min="weight">0,1 kg</span><span data-range-max="weight">100 kg</span></div>
-        <p id="choc-weight-help" class="choc-help">Regler auf das Gewicht Ihres Tieres einstellen.</p>
-        <details class="choc-exact"><summary>Genauen Gewichtswert eintippen</summary><label for="choc-weight">Körpergewicht in kg</label><input id="choc-weight" name="weight" data-number-for="weight" type="text" inputmode="decimal" autocomplete="off" value="10" aria-describedby="choc-decimal"></details>
+        <label for="choc-weight">Körpergewicht in kg</label>
+        <input id="choc-weight" name="weight" data-number-for="weight" type="text" inputmode="decimal" autocomplete="off" placeholder="Gewicht eingeben" aria-describedby="choc-weight-help">
+        <p id="choc-weight-help" class="choc-help">Sie können auch den Regler verwenden.</p>
+        <input id="choc-weight-range" name="weightRange" data-range-for="weight" type="range" min="0" max="100" step="0.1" value="0" aria-label="Körpergewicht in kg einstellen">
+        <div class="choc-range-labels"><span>0 kg</span><span>100 kg</span></div>
       </div>
-      <label for="choc-product">Schokolade / Produkt</label>
+      <label for="choc-product">Welche Schokolade hat Ihr Tier gefressen?</label>
       <select id="choc-product" name="product">
         <option value="">Bitte auswählen</option>
         <option value="milk">Vollmilchschokolade</option>
         <option value="white">Weiße Schokolade</option>
-        <option value="percent">Dunkle Schokolade – Kakaoanteil bekannt</option>
-        <option value="baking">Ungesüßte Backschokolade</option>
-        <option value="cocoa">Reines Kakaopulver</option>
-        <option value="custom">Genaue Herstellerwerte bekannt</option>
-        <option value="unknown">Sorte / Gehalt unbekannt</option>
+        <option value="percent">Dunkle Tafelschokolade</option>
+        <option value="baking">Ungesüßte Backschokolade (reine Kakaomasse)</option>
+        <option value="cocoa">Reines Kakaopulver, ungesüßt</option>
+        <option value="custom">Theobromingehalt laut Hersteller bekannt</option>
+        <option value="unknown">Sorte oder Gehalt unbekannt / Mischprodukt</option>
       </select>
       <div data-percent-panel hidden>
-        <label for="choc-percent">Kakaoanteil in %</label><input id="choc-percent" name="percent" type="text" inputmode="decimal" placeholder="z. B. 70">
-        <p class="choc-help">Grobe Modellannahme für dunkle Tafelschokolade: 15,5 × Kakaoanteil / 100 mg pro g. Der Kakaoanteil ist kein gemessener Theobrominwert. Nicht für Kuchen, Trinkkakao oder gefüllte Pralinen verwenden.</p>
+        <label for="choc-percent">Kakaoanteil laut Verpackung</label>
+        <select id="choc-percent" name="percent" aria-describedby="choc-percent-help">
+          <option value="">Bitte auswählen</option><option value="46">46 %</option><option value="55">55 %</option><option value="70">70 %</option><option value="90">90 %</option><option value="other">Anderer oder unbekannter Kakaoanteil</option>
+        </select>
+        <p id="choc-percent-help" class="choc-help">Bitte wählen Sie den genauen Aufdruck. Für andere Prozentangaben lässt sich der Gehalt anhand dieser Tabelle nicht zuverlässig schätzen.</p>
       </div>
       <div data-custom-panel hidden>
-        <div class="choc-pair">
-          <div><label for="choc-theobromine">Theobromin in mg pro 100 g</label><input id="choc-theobromine" name="theobromine100" type="text" inputmode="decimal"></div>
-          <div><label for="choc-caffeine">Koffein in mg pro 100 g</label><input id="choc-caffeine" name="caffeine100" type="text" inputmode="decimal"></div>
-        </div>
-        <p class="choc-help">Beide Werte müssen bekannt sein; einen bestätigten Wert von 0 können Sie eintragen. Unbekanntes Koffein nicht als 0 behandeln. Verwechseln Sie mg pro 100 g nicht mit mg pro g.</p>
+        <label for="choc-theobromine">Theobromin in mg pro 100 g Produkt</label>
+        <input id="choc-theobromine" name="theobromine100" type="text" inputmode="decimal" autocomplete="off" aria-describedby="choc-custom-help">
+        <p id="choc-custom-help" class="choc-help">Verwenden Sie den Herstellerwert für genau dieses Produkt. Ein Gehalt von 2 mg pro Gramm entspricht 200 mg pro 100 g. Geben Sie 0 nur ein, wenn der Hersteller diesen Wert bestätigt.</p>
       </div>
       <div class="choc-slider-field" data-slider-field="amount" data-unit="g">
-        <div class="choc-slider-heading"><label for="choc-amount-range">Gefressene Schokoladenmenge</label><output for="choc-amount-range choc-amount" data-slider-value="amount">20 g</output></div>
-        <input id="choc-amount-range" name="amountRange" data-range-for="amount" type="range" min="0.1" max="500" step="0.1" value="20" aria-describedby="choc-amount-help">
-        <div class="choc-range-labels"><span data-range-min="amount">0,1 g</span><span data-range-max="amount">500 g</span></div>
-        <p id="choc-amount-help" class="choc-help">Regler auf die gefressene Menge einstellen.</p>
-        <details class="choc-exact"><summary>Genaue Menge eintippen</summary><label for="choc-amount">Gefressene Menge in g</label><input id="choc-amount" name="amount" data-number-for="amount" type="text" inputmode="decimal" autocomplete="off" value="20" aria-describedby="choc-decimal"></details>
+        <label for="choc-amount">Gefressene Schokoladenmenge in g</label>
+        <input id="choc-amount" name="amount" data-number-for="amount" type="text" inputmode="decimal" autocomplete="off" placeholder="Menge eingeben" aria-describedby="choc-amount-help">
+        <p id="choc-amount-help" class="choc-help">Wie viele Gramm fehlen von der Tafel? Sie können auch den Regler verwenden. Bei einer geschätzten Menge geben Sie die größere plausible Menge an.</p>
+        <input id="choc-amount-range" name="amountRange" data-range-for="amount" type="range" min="0" max="500" step="0.1" value="0" aria-label="Gefressene Menge in Gramm einstellen">
+        <div class="choc-range-labels"><span>0 g</span><span>500 g</span></div>
       </div>
-      <label class="choc-check"><input name="unknownAmount" type="checkbox"> Menge unbekannt</label>
-      <p id="choc-decimal" class="choc-help">Komma oder Punkt als Dezimalzeichen möglich. Bei mehreren möglichen Mengen die größere plausible Menge angeben. Für Mischprodukte muss der Schokoladenanteil fachlich eingeordnet werden.</p>
+      <label class="choc-check"><input name="unknownAmount" type="checkbox"> Ich weiß nicht, wie viel mein Tier gefressen hat.</label>
       <div class="choc-screen">
-        <label class="choc-check"><input name="symptoms" type="checkbox"> Mein Tier zeigt Beschwerden, z. B. Unruhe, Erbrechen, Zittern, Schwäche oder auffällige Atmung.</label>
-        <label class="choc-check"><input name="extraHazards" type="checkbox"> Weitere Gefahr möglich: Xylit, Rosinen, Macadamia, Alkohol, zusätzliche Koffeinquellen oder verschluckte Verpackung.</label>
+        <label class="choc-check"><input name="symptoms" type="checkbox"> Mein Tier zeigt Beschwerden, etwa Unruhe, Erbrechen, Zittern, Schwäche oder auffällige Atmung.</label>
+        <label class="choc-check"><input name="extraHazards" type="checkbox"> Es kommen weitere Gefahren infrage, etwa Birkenzucker (Xylit), Rosinen, Macadamianüsse, Alkohol, Kaffee oder verschluckte Verpackung.</label>
       </div>
-      <button type="submit">Belastung schätzen</button>
-      <p class="choc-error" data-error role="alert" hidden></p>
+      <p class="choc-banner" data-immediate hidden><strong>Bitte jetzt anrufen.</strong> Lassen Sie die Aufnahme sofort tierärztlich abklären.</p>
+      <button type="submit">Theobromindosis schätzen</button>
+      <p class="choc-error" data-error role="alert" tabindex="-1" hidden></p>
     </form>
-    <div class="choc-result" aria-live="polite" aria-atomic="true">
-      <p class="choc-kicker">2 · Orientierung</p>
-      <div data-empty><h3>Wie groß ist die Belastung?</h3><p>Der Rechner schätzt die aufgenommene Menge von <b>Theobromin und Koffein zusammen</b> in mg pro kg Körpergewicht.</p><p>Er legt keine sichere Verzehrmenge fest und ersetzt keine tierärztliche Entscheidung.</p></div>
+    <div class="choc-result" aria-live="polite" aria-atomic="true" tabindex="-1">
+      <p class="choc-kicker">Ergebnis</p>
+      <div data-empty><h3>Wie hoch war die Theobromindosis?</h3><p>Aus Schokoladensorte, gefressener Menge und Körpergewicht schätzt der Rechner, wie viel Theobromin Ihr Tier pro Kilogramm aufgenommen hat. Für Hunde ordnet er die Dosis zusätzlich ein.</p></div>
       <div data-result hidden>
-        <p class="choc-dose" data-dose></p><p class="choc-help" data-total></p>
         <h3 data-status></h3><p data-action></p><ul data-issues></ul>
-        <p class="choc-help" data-assumption></p>
+        <p class="choc-dose" data-dose></p><p data-total></p><p class="choc-help" data-assumption></p>
         <div data-thresholds hidden>
-          <h4>Rechnerische Orientierung für diesen Hund</h4>
-          <p class="choc-help">Mengen, bei denen die folgenden Orientierungswerte unter der gewählten Gehaltsannahme erreicht werden. <b>Keine Freigrenzen.</b></p>
-          <div class="choc-table-wrap"><table><thead><tr><th>Orientierungswert</th><th>Produktmenge</th></tr></thead><tbody data-threshold-rows></tbody></table></div>
+          <h4>Welche Schokoladenmenge entspricht diesen Dosen?</h4>
+          <p class="choc-help" data-threshold-help></p>
+          <div class="choc-table-wrap"><table><thead><tr><th scope="col">Theobromin pro kg Hund</th><th scope="col">Gramm dieses Produkts</th></tr></thead><tbody data-threshold-rows></tbody></table></div>
         </div>
       </div>
-      <div class="choc-contact"><b>Bei Aufnahme:</b> Produktverpackung, Gewicht, Menge und Zeitpunkt bereithalten. Kein Erbrechen auslösen und keine Hausmittel geben, sofern nicht konkret tierärztlich angeordnet.</div>
+      <div class="choc-contact"><strong>Für den Anruf</strong><p>Halten Sie Verpackung, Körpergewicht, Menge und Zeitpunkt bereit. Lösen Sie selbst kein Erbrechen aus und geben Sie keine Hausmittel.</p><p>Während der Öffnungszeiten erreichen Sie uns in <a href="tel:+4315454976">1050 Wien unter +43 1 54 54 976</a> oder in <a href="tel:+4312832779">1220 Wien unter +43 1 28 32 779</a>.</p></div>
     </div>
   </div>
-  <noscript><p class="choc-banner">Für die Berechnung ist JavaScript erforderlich. Bei einer möglichen Aufnahme rufen Sie bitte direkt eine Tierarztpraxis oder Tierklinik an.</p></noscript>
-  <details class="choc-method"><summary>Rechengrundlage und Grenzen</summary>
-    <p>Dosis = Produktmenge in g × geschätzter Gesamtgehalt in mg/g ÷ Körpergewicht in kg. Die Konzentrationen beziehen sich auf <b>Theobromin plus Koffein</b>, nicht ausschließlich auf Theobromin.</p>
-    <div class="choc-table-wrap"><table><thead><tr><th>Produkt</th><th>Tabellenwert (mg/g gesamt)</th></tr></thead><tbody><tr><td>Vollmilchschokolade</td><td>2,3</td></tr><tr><td>Weiße Schokolade</td><td>0,04</td></tr><tr><td>Ungesüßte Backschokolade</td><td>15,5</td></tr><tr><td>Reines Kakaopulver</td><td>28,5</td></tr></tbody></table></div>
-    <p>Für dunkle Tafelschokolade wird bei bekanntem Kakaoanteil das im MSD Veterinary Manual beschriebene Näherungsmodell verwendet. Produkte schwanken; diese Schätzung ist keine Herstelleranalyse. Bei weißer Schokolade ist die Methylxanthinmenge niedrig, Fett, weitere Zutaten und Verpackung werden dadurch nicht ungefährlich.</p>
-    <p><b>Nur beim Hund:</b> Ab etwa 20 mg/kg sind erste Vergiftungszeichen beschrieben, bei 40–50 mg/kg Herz-Kreislauf-Effekte und ab etwa 60 mg/kg Krampfanfälle. Einzelne Tiere können anders reagieren. Diese Bereiche werden nicht auf Katzen oder andere Tierarten übertragen.</p>
-    <p>Beschwerden können verzögert auftreten. Bei passenden Angaben und einer niedrigen berechneten Dosis ist eine ausgeprägte Theobromin-/Koffeinvergiftung eher unwahrscheinlich. Sollten trotzdem Vergiftungsanzeichen auftreten, suchen Sie unbedingt sofort tierärztliche Hilfe. Bereits verstrichene Zeit oder Erbrechen werden nicht als Dosisabzug gerechnet.</p>
-    <p>Quellen: <a href="https://www.msdvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals" target="_blank" rel="noopener">MSD Veterinary Manual: Chocolate Toxicosis in Animals</a>; <a href="https://www.msdvetmanual.com/multimedia/table/methylxanthine-content-of-various-types-of-chocolate" target="_blank" rel="noopener">Methylxanthin-Gehalte</a>. Geprüft am 06.12.2026.</p>
+  <noscript><p class="choc-banner">Die Berechnung benötigt JavaScript. Bei einer möglichen Vergiftung rufen Sie bitte direkt eine Tierarztpraxis oder Tierklinik an.</p></noscript>
+  <details class="choc-method"><summary>Wie wird gerechnet und was bedeuten die Einheiten?</summary>
+    <p><strong>Gramm Schokolade (g)</strong> bezeichnen die gefressene Produktmenge. Fehlt die Hälfte einer 100-g-Tafel, geben Sie 50 g ein.</p>
+    <p><strong>Milligramm Theobromin pro Kilogramm Körpergewicht (mg/kg)</strong> beschreiben die Dosis für das Tier. 50 g Vollmilchschokolade enthalten laut den verwendeten Tabellen etwa 25 bis 115 mg Theobromin. Bei einem 10 kg schweren Hund entspricht das etwa 2,5 bis 11,5 mg/kg.</p>
+    <p>Der Rechner multipliziert die gefressenen Gramm mit dem Theobromingehalt in mg/g und teilt das Ergebnis durch das Körpergewicht in kg. Die Werte einzelner Produkte schwanken. Für Hunde richtet sich die Einordnung nach dem oberen Wert der veröffentlichten Spanne oder nach Ihrer Herstellerangabe.</p>
+    <div class="choc-table-wrap"><table><thead><tr><th scope="col">Schokolade oder Kakaoprodukt</th><th scope="col">Theobromin in mg pro Gramm</th></tr></thead><tbody>
+      <tr><td>Vollmilchschokolade</td><td>0,5 bis 2,3</td></tr><tr><td>Weiße Schokolade</td><td>0,009 bis 0,035</td></tr><tr><td>Dunkle Tafelschokolade, 46 % Kakao</td><td>2 bis 8,8</td></tr><tr><td>Dunkle Tafelschokolade, 55 % Kakao</td><td>5 bis 8,8</td></tr><tr><td>Dunkle Tafelschokolade, 70 % Kakao</td><td>5,5 bis 13,6</td></tr><tr><td>Dunkle Tafelschokolade, 90 % Kakao</td><td>6,5 bis 26</td></tr><tr><td>Ungesüßte Backschokolade (reine Kakaomasse)</td><td>12 bis 19,6</td></tr><tr><td>Reines Kakaopulver</td><td>4,5 bis 30</td></tr>
+    </tbody></table></div>
+    <p>Für gefüllte Pralinen, Kuchen, Trinkkakao oder Schokolade mit anderem Kakaoanteil wählen Sie „Sorte oder Gehalt unbekannt“ oder tragen einen bestätigten Herstellerwert ein. Auch bei weißer Schokolade können Fett, andere Zutaten oder die Verpackung Beschwerden verursachen.</p>
+    <p>Beim Hund sind ab etwa 20 mg/kg erste Vergiftungszeichen, bei etwa 40 bis 50 mg/kg Herz-Kreislauf-Störungen und ab etwa 60 mg/kg Krampfanfälle beschrieben. Das sind Orientierungswerte. Tiere reagieren unterschiedlich, und Beschwerden können verzögert auftreten. Für Katzen und andere Tierarten ist eine individuelle tierärztliche Einschätzung erforderlich.</p>
+    <p><strong>Fachquellen</strong></p><ul><li><a href="https://www.vetpharm.uzh.ch/CLINITOX/TOXDB/KLT_063.htm" target="_blank" rel="noopener">Universität Zürich, CliniTox – Theobromingehalte und toxische Dosis</a></li><li><a href="https://europeanpetfood.org/wp-content/uploads/2024/09/FEDIAF-Nutritional-Guidelines_2024.pdf#page=69" target="_blank" rel="noopener">FEDIAF, Nutritional Guidelines 2024 – Tabelle VII-15, Seite 69 (PDF)</a></li><li><a href="https://www.uni-giessen.de/de/fbz/fb10/institute_klinikum/klinikum/kleintierklinik/Chirurgie/neurologie/Patienteninformation/s/schokoladenvergiftung" target="_blank" rel="noopener">Universität Gießen – Schokoladenvergiftung bei Hund und Katze</a></li></ul>
   </details>
-  <p class="choc-privacy">Die Berechnung läuft ausschließlich auf Ihrem Gerät. Die Eingaben werden nicht gespeichert oder übertragen.</p>
+  <p class="choc-privacy">Die Berechnung erfolgt auf Ihrem Gerät. Ihre Eingaben werden weder gespeichert noch übertragen.</p>
 </section>
 <section class="related"><h2>Weiterlesen</h2><a href="/vorschau/giftige-pflanzen-lebensmittel-haushalt/">Gefahren im Haushalt: Pflanzen, Lebensmittel und mehr</a></section><h2>Tierärztlicher Kontakt</h2><div class="alert"><b>Bei möglicher Giftaufnahme bitte anrufen.</b><p>Tierarztpraxis am Mühlgrund, Langobardenstraße 44, 1220 Wien<br>Während der Öffnungszeiten: <a href="tel:+4312832779">+43 1 28 32 779</a>.</p><p>Außerhalb der Öffnungszeiten direkt eine aktuell geöffnete Tierklinik oder den tierärztlichen Notdienst kontaktieren. Keine zeitkritische Anfrage per E-Mail oder Online-Routinetermin.</p></div><div class="alert"><b>Bei möglicher Giftaufnahme bitte anrufen.</b><p>Tierarztpraxis am Bacherplatz, Arbeitergasse 4/4, 1050 Wien<br>Während der Öffnungszeiten: <a href="tel:+4315454976">+43 1 54 54 976</a>.</p><p>Außerhalb der Öffnungszeiten direkt eine aktuell geöffnete Tierklinik oder den tierärztlichen Notdienst kontaktieren. Keine zeitkritische Anfrage per E-Mail oder Online-Routinetermin.</p></div></main><footer class="preview-footer"><a href="/vorschau/">Zur Übersicht aller Themen</a><span>Vorschau – Entwurf zur Durchsicht</span></footer></body></html>
