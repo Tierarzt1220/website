@@ -1,5 +1,5 @@
 ---
-title: "Blutdruckmessung bei Hund und Katze | 1220 Wien"
+title: "Blutdruckmessung bei Hund und Katze – 1220 Wien"
 description: "Bluthochdruck bleibt oft unbemerkt. Wann eine Blutdruckmessung sinnvoll ist und wie wir Hund und Katze möglichst ruhig untersuchen."
 excerpt: "Bluthochdruck bleibt oft unbemerkt. Wann eine Blutdruckmessung sinnvoll ist und wie wir Hund und Katze möglichst ruhig untersuchen."
 layout: "single"

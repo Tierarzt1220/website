@@ -1,5 +1,5 @@
 ---
-title: "Ohrenentzündung bei Hund und Katze | 1220 Wien"
+title: "Ohrenentzündung bei Hund und Katze – 1220 Wien"
 description: "Kopfschütteln, Juckreiz oder Ohrgeruch: Ohrenentzündungen untersuchen lassen und die Ursache gezielt behandeln."
 excerpt: "Kopfschütteln, Juckreiz oder Ohrgeruch: Ohrenentzündungen untersuchen lassen und die Ursache gezielt behandeln."
 layout: "single"

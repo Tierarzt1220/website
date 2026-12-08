@@ -1,5 +1,5 @@
 ---
-title: "Nach der Operation: Pflege und Nachkontrolle | 1220 Wien"
+title: "Nach der Operation: Pflege und Nachkontrolle – 1220 Wien"
 description: "Hund und Katze nach einer Operation betreuen: Wundschutz, Medikamente, Bewegung und Warnzeichen für die Zeit zu Hause."
 excerpt: "Hund und Katze nach einer Operation betreuen: Wundschutz, Medikamente, Bewegung und Warnzeichen für die Zeit zu Hause."
 layout: "single"

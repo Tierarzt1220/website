@@ -1,5 +1,5 @@
 ---
-title: "Arthrose und Schmerzen bei Hund und Katze | 1220 Wien"
+title: "Arthrose und Schmerzen bei Hund und Katze – 1220 Wien"
 description: "Steifheit, weniger Bewegung oder Rückzug? So werden Schmerzen bei Hund und Katze erkannt, abgeklärt und individuell behandelt."
 excerpt: "Steifheit, weniger Bewegung oder Rückzug? So werden Schmerzen bei Hund und Katze erkannt, abgeklärt und individuell behandelt."
 layout: "single"

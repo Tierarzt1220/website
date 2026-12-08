@@ -1,5 +1,5 @@
 ---
-title: "Stressärmer zum Tierarzt mit Hund und Katze | 1220 Wien"
+title: "Stressärmer zum Tierarzt mit Hund und Katze – 1220 Wien"
 description: "Transportbox, Training und Terminvorbereitung: So können Sie Ihrem Hund oder Ihrer Katze den Tierarztbesuch erleichtern."
 excerpt: "Transportbox, Training und Terminvorbereitung: So können Sie Ihrem Hund oder Ihrer Katze den Tierarztbesuch erleichtern."
 layout: "single"

@@ -1,5 +1,5 @@
 ---
-title: "Augenuntersuchung bei Hund und Katze | 1220 Wien"
+title: "Augenuntersuchung bei Hund und Katze – 1220 Wien"
 description: "Rotes Auge, Tränen oder Zukneifen: Wann Hund und Katze rasch untersucht werden sollten und wie eine Augenabklärung abläuft."
 excerpt: "Rotes Auge, Tränen oder Zukneifen: Wann Hund und Katze rasch untersucht werden sollten und wie eine Augenabklärung abläuft."
 layout: "single"

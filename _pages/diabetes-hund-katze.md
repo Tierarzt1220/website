@@ -1,5 +1,5 @@
 ---
-title: "Diabetes bei Hund und Katze | 1220 Wien"
+title: "Diabetes bei Hund und Katze – 1220 Wien"
 description: "Diabetes erkennen und begleiten: Symptome, Diagnose, Behandlung und sichere Alltagsroutinen für Hund und Katze."
 excerpt: "Diabetes erkennen und begleiten: Symptome, Diagnose, Behandlung und sichere Alltagsroutinen für Hund und Katze."
 layout: "single"

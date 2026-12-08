@@ -1,5 +1,5 @@
 ---
-title: "Nierenerkrankungen bei Hund und Katze | 1220 Wien"
+title: "Nierenerkrankungen bei Hund und Katze – 1220 Wien"
 description: "Mehr Durst, Gewichtsverlust oder weniger Appetit: Nierenprobleme erkennen, gezielt untersuchen und langfristig begleiten."
 excerpt: "Mehr Durst, Gewichtsverlust oder weniger Appetit: Nierenprobleme erkennen, gezielt untersuchen und langfristig begleiten."
 layout: "single"

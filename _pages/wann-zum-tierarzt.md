@@ -1,5 +1,5 @@
 ---
-title: "Wann muss mein Tier zum Tierarzt? | 1220 Wien"
+title: "Wann muss mein Tier zum Tierarzt? – 1220 Wien"
 description: "Notfall oder regulärer Termin? Wichtige Warnzeichen bei Hund, Katze und kleinen Heimtieren und die richtige Vorbereitung auf den Anruf."
 excerpt: "Notfall oder regulärer Termin? Wichtige Warnzeichen bei Hund, Katze und kleinen Heimtieren und die richtige Vorbereitung auf den Anruf."
 layout: "single"

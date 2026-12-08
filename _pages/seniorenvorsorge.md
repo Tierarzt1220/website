@@ -1,5 +1,5 @@
 ---
-title: "Seniorenvorsorge für Hund und Katze | 1220 Wien"
+title: "Seniorenvorsorge für Hund und Katze – 1220 Wien"
 description: "Ältere Hunde und Katzen gezielt begleiten: Gesundheitscheck, Veränderungen im Alltag und individuelle Vorsorge beim Tierarzt."
 excerpt: "Ältere Hunde und Katzen gezielt begleiten: Gesundheitscheck, Veränderungen im Alltag und individuelle Vorsorge beim Tierarzt."
 layout: "single"

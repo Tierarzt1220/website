@@ -1,5 +1,5 @@
 ---
-title: "Harnwegsprobleme bei Hund und Katze | 1220 Wien"
+title: "Harnwegsprobleme bei Hund und Katze – 1220 Wien"
 description: "Häufiger Harnabsatz, Blut im Urin oder Pressen: Ursachen, Untersuchung und Warnzeichen bei Harnwegsproblemen von Hund und Katze."
 excerpt: "Häufiger Harnabsatz, Blut im Urin oder Pressen: Ursachen, Untersuchung und Warnzeichen bei Harnwegsproblemen von Hund und Katze."
 layout: "single"

@@ -1,5 +1,5 @@
 ---
-title: "Der erste Tierarztbesuch mit Welpen und Kitten | 1220 Wien"
+title: "Der erste Tierarztbesuch mit Welpen und Kitten – 1220 Wien"
 description: "Gut vorbereitet zum ersten Tierarztbesuch: Untersuchung, Impfplanung, Parasitenvorsorge und Fragen zu jungen Hunden und Katzen."
 excerpt: "Gut vorbereitet zum ersten Tierarztbesuch: Untersuchung, Impfplanung, Parasitenvorsorge und Fragen zu jungen Hunden und Katzen."
 layout: "single"

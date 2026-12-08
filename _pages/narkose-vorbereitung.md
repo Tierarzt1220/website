@@ -1,5 +1,5 @@
 ---
-title: "Narkose bei Hund und Katze: gut vorbereitet | 1220 Wien"
+title: "Narkose bei Hund und Katze: gut vorbereitet – 1220 Wien"
 description: "Vor einer Narkose: Voruntersuchung, Fütterung, Medikamente und individuelle Vorbereitung für Hund, Katze und kleine Heimtiere."
 excerpt: "Vor einer Narkose: Voruntersuchung, Fütterung, Medikamente und individuelle Vorbereitung für Hund, Katze und kleine Heimtiere."
 layout: "single"

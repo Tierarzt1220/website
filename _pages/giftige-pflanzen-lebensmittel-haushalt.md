@@ -1,5 +1,5 @@
 ---
-title: "Giftige Pflanzen, Lebensmittel und andere Gefahren im Haushalt | 1220 Wien"
+title: "Giftige Pflanzen, Lebensmittel und andere Gefahren im Haushalt – 1220 Wien"
 description: "Ausdrücklich unvollständige Orientierung zu Giftstoffen und gefährlichen Gegenständen für Haustiere: Wann Sie sofort tierärztliche Hilfe brauchen."
 excerpt: "Ausdrücklich unvollständige Orientierung zu Giftstoffen und gefährlichen Gegenständen für Haustiere: Wann Sie sofort tierärztliche Hilfe brauchen."
 layout: "single"

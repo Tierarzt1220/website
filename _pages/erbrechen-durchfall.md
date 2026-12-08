@@ -1,5 +1,5 @@
 ---
-title: "Erbrechen und Durchfall bei Hund und Katze | 1220 Wien"
+title: "Erbrechen und Durchfall bei Hund und Katze – 1220 Wien"
 description: "Verdauungsbeschwerden bei Hund und Katze: Warnzeichen, sinnvolle Untersuchungen und Tipps zur Vorbereitung auf den Tierarzttermin."
 excerpt: "Verdauungsbeschwerden bei Hund und Katze: Warnzeichen, sinnvolle Untersuchungen und Tipps zur Vorbereitung auf den Tierarzttermin."
 layout: "single"

@@ -1,5 +1,5 @@
 ---
-title: "FIP bei Katzen – Diagnose und Behandlung in Österreich | 1220 Wien"
+title: "FIP bei Katzen – Diagnose und Behandlung in Österreich – 1220 Wien"
 description: "Welche Anzeichen für FIP sprechen, wie die Diagnose gestellt wird und wie Katzen in Österreich das antivirale Medikament GS-441524 auf tierärztliches Rezept erhalten."
 excerpt: "Welche Anzeichen für FIP sprechen, wie die Diagnose gestellt wird und wie Katzen in Österreich das antivirale Medikament GS-441524 auf tierärztliches Rezept erhalten."
 layout: "single"

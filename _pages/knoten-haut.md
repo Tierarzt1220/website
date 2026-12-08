@@ -1,5 +1,5 @@
 ---
-title: "Knoten und Umfangsvermehrungen bei Hund und Katze | 1220 Wien"
+title: "Knoten und Umfangsvermehrungen bei Hund und Katze – 1220 Wien"
 description: "Ein neuer Knoten unter der Haut? Warum Abtasten allein nicht genügt und welche Schritte bei Hund und Katze sinnvoll sein können."
 excerpt: "Ein neuer Knoten unter der Haut? Warum Abtasten allein nicht genügt und welche Schritte bei Hund und Katze sinnvoll sein können."
 layout: "single"
