@@ -35,4 +35,4 @@ Wir freuen uns über die positive Entwicklung unserer Ordination und darauf, Sie
 
 **Tierarztpraxis am Mühlgrund**  
 Langobardenstraße 44, 1220 Wien  
-[www.tierarzt.cc](https://www.tierarzt.cc) · Tel: [01 / 28 32 779](tel:+4312832779)
+[tierarzt.cc](https://tierarzt.cc/) · Tel: [01 / 28 32 779](tel:+4312832779)
